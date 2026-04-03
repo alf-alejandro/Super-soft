@@ -59,11 +59,11 @@ ENTRY_USD            = CAPITAL_TOTAL * ENTRY_PCT   # $1 por activo
 RESOLVED_UP_THRESH   = 0.98
 RESOLVED_DN_THRESH   = 0.02
 
-CONSENSUS_FULL       = 0.80
-CONSENSUS_SOFT       = 0.80
+CONSENSUS_FULL       = 0.77
+CONSENSUS_SOFT       = 0.66
 
-ENTRY_MIN_PRICE      = 0.65
-STOP_LOSS_PRICE      = 0.33
+ENTRY_MIN_PRICE      = 0.66
+STOP_LOSS_PRICE      = 0.44
 MID_HISTORY_SIZE     = 3
 
 LOG_FILE   = os.environ.get("LOG_FILE",   "/data/basket_log.json")
